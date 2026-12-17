@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Recruiting Handbook</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+  <!-- Connects the design file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== TOP BAR ===================== -->
+  <header class="topbar">
+
+    <!-- MENU (top-left). Click "Menu" to open the dropdown. -->
+    <div class="menu">
+      <button class="menu-button" onclick="toggleMenu()">
+        <span class="menu-icon">&#9776;</span> Menu
+      </button>
+
+      <!-- The dropdown itself. Each "menu-group" is a tab with its pages underneath. -->
+      <div class="dropdown" id="dropdown">
+
+        <div class="menu-group">
+          <p class="menu-heading">Getting Started</p>
+          <a href="timeline.html">Recruiting Timeline</a>
+          <a href="#">Groups &amp; Banks</a>
+        </div>
+
+        <div class="menu-group">
+          <p class="menu-heading">Technicals</p>
+          <a href="#">Accounting</a>
+          <a href="#">Valuation</a>
+          <a href="#">DCF</a>
+          <a href="#">M&amp;A &amp; LBOs</a>
+        </div>
+
+        <div class="menu-group">
+          <p class="menu-heading">The Process</p>
+          <a href="#">Networking</a>
+          <a href="#">Behaviorals</a>
+          <a href="#">Superdays</a>
+        </div>
+
+        <div class="menu-group">
+          <p class="menu-heading">The Toolkit</p>
+          <a href="#">Contacts</a>
+          <a href="#">Trackers &amp; Templates</a>
+          <a href="#">Resources</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Center title (the "monogram" look) -->
+    <a href="index.html" class="wordmark">The Recruiting Handbook</a>
+
+    <!-- Right side: small detail, change or delete -->
+    <span class="est">Est. 2026</span>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <p class="eyebrow">A Guide to Investment Banking Recruiting</p>
+    <h1>The Recruiting<br><em>Handbook.</em></h1>
+    <div class="rule"></div>
+    <p class="intro">
+      Everything you need to know to survive sophomore recruitment.
+      Start now so we can have neighboring houses in the Hamptons one day.
+    </p>
+    <a href="timeline.html" class="button">Start with the Timeline</a>
+  </section>
+
+  <!-- ===================== THE SECTIONS ===================== -->
+  <section class="chapters">
+    <h2>The Chapters</h2>
+    <div class="rule small"></div>
+
+    <div class="chapter-grid">
+
+      <a href="timeline.html" class="chapter">
+        <span class="number">I</span>
+        <h3>The Timeline</h3>
+        <p>What to do freshman year through senior year, and when applications open.</p>
+      </a>
+
+      <a href="#" class="chapter">
+        <span class="number">II</span>
+        <h3>Networking</h3>
+        <p>Cold emails, coffee chats, and how to be remembered for the right reasons.</p>
+      </a>
+
+      <a href="#" class="chapter">
+        <span class="number">III</span>
+        <h3>Technicals</h3>
+        <p>Accounting, valuation, DCFs, LBOs, and M&amp;A, explained plainly.</p>
+      </a>
+
+      <a href="#" class="chapter">
+        <span class="number">IV</span>
+        <h3>Behaviorals</h3>
+        <p>"Walk me through your resume," "Why banking," and stories that land.</p>
+      </a>
+
+      <a href="#" class="chapter">
+        <span class="number">V</span>
+        <h3>Superdays</h3>
+        <p>What the final round looks like and how to close it out.</p>
+      </a>
+
+      <a href="#" class="chapter">
+        <span class="number">VI</span>
+        <h3>The Toolkit</h3>
+        <p>Contacts, trackers, and the templates I used, all in one place.</p>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ===================== QUOTE BANNER ===================== -->
+  <section class="banner">
+    <p class="quote">"Be early, be prepared, and always send the thank-you note."</p>
+    <p class="quote-credit">Rule No. 1</p>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <p class="footer-mark">The Recruiting Handbook</p>
+    <p>Made for my little brother.</p>
+  </footer>
+
+  <!-- ===================== SCRIPT: makes the menu open and close ===================== -->
+  <script>
+    function toggleMenu() {
+      document.getElementById("dropdown").classList.toggle("open");
+    }
+    // Close the menu if you click anywhere else on the page
+    document.addEventListener("click", function (event) {
+      if (!event.target.closest(".menu")) {
+        document.getElementById("dropdown").classList.remove("open");
+      }
+    });
+  </script>
+
+</body>
+</html>

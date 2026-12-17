@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recruiting Timeline | The Recruiting Handbook</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+  <!-- Connects the design file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== TOP BAR ===================== -->
+  <header class="topbar">
+
+    <!-- MENU (top-left). Click "Menu" to open the dropdown. -->
+    <div class="menu">
+      <button class="menu-button" onclick="toggleMenu()">
+        <span class="menu-icon">&#9776;</span> Menu
+      </button>
+
+      <!-- The dropdown itself. Each "menu-group" is a tab with its pages underneath. -->
+      <div class="dropdown" id="dropdown">
+
+        <div class="menu-group">
+          <p class="menu-heading">Getting Started</p>
+          <a href="timeline.html">Recruiting Timeline</a>
+          <a href="#">Groups &amp; Banks</a>
+        </div>
+
+        <div class="menu-group">
+          <p class="menu-heading">Technicals</p>
+          <a href="#">Accounting</a>
+          <a href="#">Valuation</a>
+          <a href="#">DCF</a>
+          <a href="#">M&amp;A &amp; LBOs</a>
+        </div>
+
+        <div class="menu-group">
+          <p class="menu-heading">The Process</p>
+          <a href="#">Networking</a>
+          <a href="#">Behaviorals</a>
+          <a href="#">Superdays</a>
+        </div>
+
+        <div class="menu-group">
+          <p class="menu-heading">The Toolkit</p>
+          <a href="#">Contacts</a>
+          <a href="#">Trackers &amp; Templates</a>
+          <a href="#">Resources</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Center title (the "monogram" look) -->
+    <a href="index.html" class="wordmark">The Recruiting Handbook</a>
+
+    <!-- Right side: small detail, change or delete -->
+    <span class="est">Est. 2026</span>
+  </header>
+
+  <!-- ===================== PAGE TITLE ===================== -->
+  <section class="page-hero">
+    <p class="eyebrow">Chapter I</p>
+    <h1>The <em>Timeline</em></h1>
+    <div class="rule"></div>
+    <p class="intro">
+      Banking recruits for your junior summer internship during your
+      <strong>sophomore</strong> year. That means freshman year is your head start.
+      Here's what to do, and when.
+    </p>
+  </section>
+
+  <!-- ===================== WARNING BANNER ===================== -->
+  <section class="alert">
+    <p class="alert-label">Read this first</p>
+    <h2>Recruiting happens <em>sophomore</em> year, and it keeps getting earlier.</h2>
+    <p>
+      Junior summer internships are filled during sophomore year, <strong>not</strong>
+      junior year. Last cycle, some banks opened applications in August and September
+      of sophomore year, almost two years before the internship starts. For you, that
+      could mean <strong>applications opening as early as August 2027</strong>, right
+      after freshman year ends.
+    </p>
+    <p class="alert-bottom">Plan to be ready by the end of freshman year.</p>
+  </section>
+
+  <!-- ===================== THE TIMELINE =====================
+       Each "stop" is one point in time. To add one, copy a whole
+       <div class="stop"> ... </div> block and change the text.
+       Add the word "here" to a stop's class to mark "You are here."
+  -->
+  <section class="timeline">
+
+    <div class="stop done">
+      <p class="when">Freshman Fall &middot; Sep &ndash; Dec 2026</p>
+      <h3>Get your footing</h3>
+      <ul>
+        <li>Protect your GPA. Banks screen on it (aim for 3.7+).</li>
+        <li>Apply to finance and investment clubs on campus.</li>
+        <li>Make a LinkedIn and a one-page resume.</li>
+      </ul>
+    </div>
+
+    <div class="stop here">
+      <span class="here-tag">You are here</span>
+      <p class="when">Freshman Spring &middot; Jan &ndash; May 2027</p>
+      <h3>Start building the machine</h3>
+      <ul>
+        <li>Keep the GPA up. Seriously.</li>
+        <li>Learn the basics: the three financial statements and how they connect.</li>
+        <li>Start light networking: alumni from your school at banks you like.</li>
+        <li>Apply to freshman and sophomore early-insight and diversity programs.</li>
+        <li>Land <em>something</em> for the summer.</li>
+      </ul>
+    </div>
+
+    <div class="stop">
+      <p class="when">Summer after Freshman Year &middot; 2027</p>
+      <h3>Get relevant experience</h3>
+      <ul>
+        <li><strong>Heads up:</strong> some applications may open before this summer is even over. Have your resume ready.</li>
+        <li>Any finance-adjacent internship counts: boutique bank, wealth management, startup, a local firm.</li>
+        <li>Start technicals prep for real: accounting, valuation, DCF.</li>
+        <li>Build your networking list and start coffee chats.</li>
+      </ul>
+    </div>
+
+    <div class="stop peak">
+      <span class="peak-tag">Peak season</span>
+      <p class="when">Sophomore Fall &middot; Aug &ndash; Dec 2027</p>
+      <h3>Applications open</h3>
+      <ul>
+        <li>The earliest banks open applications as soon as August or September.</li>
+        <li>Networking calls every week. Get your name known in each group.</li>
+        <li>Technicals and "Why banking?" should be locked in.</li>
+        <li>HireVues (recorded video interviews) start coming in.</li>
+      </ul>
+    </div>
+
+    <div class="stop peak">
+      <p class="when">Sophomore Winter &middot; Dec 2027 &ndash; Feb 2028</p>
+      <h3>The heaviest window</h3>
+      <ul>
+        <li>Most big banks post and close applications around here.</li>
+        <li>First-round interviews, then Superdays (the final round).</li>
+        <li>Offers go out. Many fill fast, so apply the day a posting opens.</li>
+      </ul>
+    </div>
+
+    <div class="stop">
+      <p class="when">Summer after Sophomore Year &middot; 2028</p>
+      <h3>Sophomore internship</h3>
+      <ul>
+        <li>Offer secured? Do a strong sophomore-summer internship anyway.</li>
+        <li>No offer yet? Keep recruiting. Smaller banks hire later.</li>
+      </ul>
+    </div>
+
+    <div class="stop goal">
+      <p class="when">Junior Summer &middot; 2029</p>
+      <h3>The summer analyst internship</h3>
+      <ul>
+        <li>The goal of all of this: about 10 weeks at the bank.</li>
+        <li>Do well and you get a return offer for a full-time job.</li>
+      </ul>
+    </div>
+
+    <div class="stop">
+      <p class="when">Senior Year &middot; 2029 &ndash; 2030</p>
+      <h3>Victory lap</h3>
+      <ul>
+        <li>Accept the full-time offer and enjoy senior year.</li>
+        <li>Just look at your chud sister doing nothing but drinking and imagine how fun it could be!</li>
+        <li>Start as a first-year analyst the summer after graduation.</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <!-- ===================== OUR BEST GUESS ===================== -->
+  <section class="estimates">
+    <p class="eyebrow">The Forecast</p>
+    <h2>My best guess for your cycle</h2>
+    <div class="rule small"></div>
+    <p class="estimates-intro">
+      Nobody publishes the calendar ahead of time, so here's my guess based on how
+      this year's cycle (the class one year ahead of you) played out. This year the
+      first big applications opened in <strong>September 2026</strong>, a wave of banks
+      followed from late November into December, and the rest are expected through
+      January. Assume your year runs the same or a few weeks <em>earlier</em>.
+    </p>
+
+    <div class="estimate-grid">
+      <div class="estimate">
+        <p class="estimate-label">Insight Programs</p>
+        <p class="estimate-date">Spring 2027 <span>&amp;</span> Fall 2027</p>
+        <p>Freshman programs open around Feb&ndash;Apr 2027 (right now). Sophomore
+           insight days and early-ID programs open Sep&ndash;Nov 2027. Many feed straight
+           into interviews, so treat them like real applications.</p>
+      </div>
+      <div class="estimate">
+        <p class="estimate-label">Applications</p>
+        <p class="estimate-date">Aug 2027 &ndash; Jan 2028</p>
+        <p>The first boutiques could open as early as August or September 2027. The
+           big wave (bulge brackets and most banks) likely lands Nov 2027 &ndash; Jan 2028.
+           Apply the day a posting goes live. Most review on a rolling basis.</p>
+      </div>
+      <div class="estimate">
+        <p class="estimate-label">Interviews</p>
+        <p class="estimate-date">Oct 2027 &ndash; Feb 2028</p>
+        <p>HireVues and online tests often arrive within days of applying, then first
+           rounds a few weeks later. Have technicals and your story locked by
+           October 2027.</p>
+      </div>
+      <div class="estimate">
+        <p class="estimate-label">Superdays</p>
+        <p class="estimate-date">Nov 2027 &ndash; Mar 2028</p>
+        <p>The early movers run Superdays (the final round) as soon as late fall. Most
+           happen Dec 2027 &ndash; Feb 2028, with offers given on the spot or within days.
+           Smaller banks keep hiring into spring.</p>
+      </div>
+    </div>
+
+    <div class="insight-row">
+      <div class="insight">
+        <h3>The domino effect</h3>
+        <p>Once one bank moves first, the others follow almost immediately so they
+           aren't left with the leftovers. One early posting usually means the whole
+           Street is about to open. When you see the first one, assume the rest are
+           days or weeks away, not months.</p>
+      </div>
+      <div class="insight">
+        <h3>San Francisco vs. New York</h3>
+        <p>West Coast offices, especially SF, usually run about 1&ndash;2 weeks ahead
+           of New York. That's actually helpful. If you want to try for both, you can
+           stagger it: do SF first, then pivot to NYC without everything landing in
+           the same week.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NOTE ===================== -->
+  <section class="note">
+    <p>
+      <strong>A note on dates:</strong> every bank runs its own calendar, and it
+      keeps moving earlier every year. These dates are based on recent cycles.
+      Always check each bank's careers page, and set reminders.
+    </p>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <p class="footer-mark">The Recruiting Handbook</p>
+    <p>Made for my little brother.</p>
+  </footer>
+
+  <!-- ===================== SCRIPT: makes the menu open and close ===================== -->
+  <script>
+    function toggleMenu() {
+      document.getElementById("dropdown").classList.toggle("open");
+    }
+    // Close the menu if you click anywhere else on the page
+    document.addEventListener("click", function (event) {
+      if (!event.target.closest(".menu")) {
+        document.getElementById("dropdown").classList.remove("open");
+      }
+    });
+  </script>
+
+</body>
+</html>
