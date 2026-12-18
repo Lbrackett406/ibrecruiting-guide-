@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technicals | The Recruiting Handbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <button class="menu-toggle" aria-label="Open menu"><span class="bars"></span>Menu</button>
+    <a href="index.html" class="brand">The Recruiting Handbook</a>
+    <div class="header-right"><a href="timeline.html">Start here</a></div>
+  </header>
+
+  <!-- ============ FULL-SCREEN MENU ============ -->
+  <nav class="menu-panel" aria-label="Chapters">
+    <div class="menu-photo" style="background-image:url('https://images.unsplash.com/photo-1580537659466-0a9bfa916a54?auto=format&fit=crop&w=1400&q=80')"></div>
+    <div class="menu-list">
+      <button class="menu-close">Close</button>
+      <ol>
+        <li><a href="timeline.html">The Timeline</a></li>
+        <li><a href="banks.html">Groups &amp; Banks</a></li>
+        <li><a href="nontarget.html">The Non-Target Playbook</a></li>
+        <li><a href="insight.html">Insight Programs</a></li>
+        <li><a href="networking.html">Networking</a><div class="menu-sub"><a href="networking.html#who">Who to contact</a><a href="networking.html#email">Sending the email</a><a href="networking.html#call">The call</a><a href="networking.html#organized">Stay organized</a></div></li>
+        <li><a href="behaviorals.html">Behaviorals</a></li>
+        <li><a href="technicals.html">Technicals</a><div class="menu-sub"><a href="technicals.html#flashcards">Flashcards</a><a href="technicals.html#practice">Practice tools</a><a href="technicals.html#topics">Core topics</a><a href="technicals.html#materials">Study materials</a></div></li>
+        <li><a href="interviews.html">Interviews</a><div class="menu-sub"><a href="interviews.html#hirevue">HireVue</a><a href="interviews.html#first">First round</a><a href="interviews.html#superday">Superday</a><a href="interviews.html#offers">Offers</a></div></li>
+        <li><a href="toolkit.html">The Toolkit</a><div class="menu-sub"><a href="toolkit.html#downloads">Downloads</a><a href="toolkit.html#cover">Cover letters</a><a href="toolkit.html#resources">Resources</a></div></li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="hero short" style="background-image:url('https://images.unsplash.com/photo-1580537659466-0a9bfa916a54?auto=format&fit=crop&w=2000&q=80')">
+    <div class="wrap">
+      <p class="chapter-mark">Chapter VII</p>
+      <h1>Technicals</h1>
+      <p class="hero-sub">There are a million ways to study. Here's the order that works, and tools to practice with.</p>
+    </div>
+  </section>
+  <nav class="subnav" aria-label="In this chapter">
+    <div class="wrap">
+      <a href="#how">How to study</a>
+      <a href="#flashcards">Flashcards</a>
+      <a href="#practice">Practice tools</a>
+      <a href="#mustknow">Must-knows</a>
+      <a href="#topics">Core topics</a>
+      <a href="#materials">Study materials</a>
+    </div>
+  </nav>
+  <section class="section" id="how">
+    <div class="wrap split">
+      <div class="side">
+        <h2>How to study, in order</h2>
+        <p>Technicals are a checkbox, but you have to clear it.</p>
+      </div>
+      <div>
+        <ol class="steps">
+          <li><div><strong>Learn the fundamentals</strong><span>Read the basic guide for each topic until you genuinely understand it and can answer the basic questions.</span></div></li>
+          <li><div><strong>Push into the advanced material</strong><span>Go through the advanced sections and highlight everything you don't quite get. That's your study list.</span></div></li>
+          <li><div><strong>Master the 400 Questions guide</strong><span>By recruiting, know it like the back of your hand. Flashcards, Quizlet, notes, whatever works.</span></div></li>
+          <li><div><strong>Expand your practice</strong><span>Other guides, YouTube for anything that isn't clicking, or a Claude project to quiz yourself.</span></div></li>
+          <li><div><strong>Mock, mock, mock</strong><span>With other students, but mainly with older students and people you've networked with.</span></div></li>
+        </ol>
+        <div class="rule-quote">
+          <h3>As painful as it is, mocking is the best practice</h3>
+          <p>You can know every answer on paper and still freeze when someone throws a random question at you. Mocks teach you to answer on the fly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section chalk" id="flashcards">
+    <div class="wrap split">
+      <div class="side">
+        <h2>Flashcards</h2>
+        <p>Click a card to flip it. Mark the ones you know.</p>
+      </div>
+      <div>
+        <div class="deck-bar">
+          <div class="tabs-like" role="group" aria-label="Topic"><button class="chip" aria-pressed="true" data-topic="All">All</button><button class="chip" aria-pressed="false" data-topic="Accounting">Accounting</button><button class="chip" aria-pressed="false" data-topic="EV & Equity Value">EV & Equity Value</button><button class="chip" aria-pressed="false" data-topic="Valuation">Valuation</button><button class="chip" aria-pressed="false" data-topic="DCF">DCF</button><button class="chip" aria-pressed="false" data-topic="M&A">M&A</button><button class="chip" aria-pressed="false" data-topic="LBOs">LBOs</button></div>
+        </div>
+        <div class="flash" id="flash" tabindex="0" role="button" aria-label="Flashcard. Press Enter to flip.">
+          <div class="flash-inner">
+            <div class="flash-face flash-front"><span class="flash-topic" id="f-topic"></span><p class="q" id="f-q"></p><span class="flash-hint">Click to flip</span></div>
+            <div class="flash-face flash-back"><span class="flash-topic" id="f-topic2"></span><p id="f-a"></p></div>
+          </div>
+        </div>
+        <div class="deck-controls">
+          <button id="f-prev">Previous</button>
+          <button id="f-next">Next</button>
+          <button id="f-shuffle">Shuffle</button>
+          <button id="f-got" class="got">Got it</button>
+          <button id="f-reset">Reset progress</button>
+          <span class="deck-count" id="f-count"></span>
+        </div>
+        <p class="muted" style="margin-top:18px;font-size:15px">Cards you mark "Got it" are skipped next time on this device. These cover the core concepts. Use them alongside the full guides, not instead of them.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="practice">
+    <div class="wrap split">
+      <div class="side">
+        <h2>Practice tools</h2>
+        <p>Work the problems, then check yourself.</p>
+      </div>
+      <div>
+        <div class="tabs ">
+          <div role="tablist" aria-label="Practice tools"><button role="tab" aria-selected="true" aria-controls="tool-walk">Accounting walkthrough</button><button role="tab" aria-selected="false" aria-controls="tool-ad">Accretion / dilution</button><button role="tab" aria-selected="false" aria-controls="tool-lbo">Paper LBO</button></div>
+          <div role="tabpanel" id="tool-walk"><h3>Walk a change through all three statements</h3><p>Pick a scenario, say your answer out loud, then reveal one statement at a time. Assumes a 25% tax rate.</p><div class="tool">
+            <div class="tool-row"><button class="chip" aria-pressed="true" data-s="0">Depreciation goes up $10</button><button class="chip" aria-pressed="false" data-s="1">Inventory up $10, paid in cash</button><button class="chip" aria-pressed="false" data-s="2">$10 of revenue on credit</button><button class="chip" aria-pressed="false" data-s="3">$10 stock-based compensation</button><button class="chip" aria-pressed="false" data-s="4">Borrow $100 to buy equipment</button></div>
+            <div class="walk" id="walk">
+              <div><h4>Income statement</h4><p></p></div>
+              <div><h4>Cash flow statement</h4><p></p></div>
+              <div><h4>Balance sheet</h4><p></p></div>
+            </div>
+            <div class="deck-controls"><button id="w-next" class="got">Show next statement</button><button id="w-reset">Start over</button></div>
+          </div></div>
+          <div role="tabpanel" id="tool-ad" hidden><h3>Is the deal accretive or dilutive?</h3><p>Change the numbers and watch the buyer's EPS move. The defaults are the classic all-stock example.</p><div class="tool"><div class="calc">
+            <div>
+              <label>Buyer net income ($)<input type="number" id="a-ni" value="100"></label>
+              <label>Buyer shares outstanding<input type="number" id="a-sh" value="100"></label>
+              <label>Buyer share price ($)<input type="number" id="a-px" value="10"></label>
+              <label>Target net income ($)<input type="number" id="a-tni" value="20"></label>
+              <label>Purchase price ($)<input type="number" id="a-pp" value="300"></label>
+              <label>Paid in stock (%)<input type="number" id="a-stock" value="100" min="0" max="100"></label>
+              <label>Interest rate on cash used (%)<input type="number" id="a-rate" value="4"></label>
+              <label>Tax rate (%)<input type="number" id="a-tax" value="25"></label>
+            </div>
+            <div class="result" aria-live="polite">
+              <div class="big" id="a-out">&ndash;</div>
+              <p class="verdict" id="a-verdict"></p>
+              <dl><dt>EPS before</dt><dd id="a-eps0"></dd><dt>EPS after</dt><dd id="a-eps1"></dd><dt>New shares issued</dt><dd id="a-new"></dd><dt>Lost interest (after tax)</dt><dd id="a-cost"></dd></dl>
+            </div>
+          </div></div></div>
+          <div role="tabpanel" id="tool-lbo" hidden><h3>Run a paper LBO</h3><p>The math an interviewer expects you to do in your head. Check your answer here.</p><div class="tool"><div class="calc">
+            <div>
+              <label>EBITDA at purchase ($)<input type="number" id="l-e0" value="100"></label>
+              <label>Purchase multiple (x)<input type="number" id="l-m0" value="5" step="0.5"></label>
+              <label>Debt used (% of price)<input type="number" id="l-debt" value="60"></label>
+              <label>Years held<input type="number" id="l-yrs" value="5"></label>
+              <label>EBITDA at exit ($)<input type="number" id="l-e1" value="130"></label>
+              <label>Exit multiple (x)<input type="number" id="l-m1" value="5" step="0.5"></label>
+              <label>Debt left at exit ($)<input type="number" id="l-d1" value="100"></label>
+            </div>
+            <div class="result" aria-live="polite">
+              <div class="big" id="l-irr">&ndash;</div>
+              <p class="verdict" id="l-moic"></p>
+              <dl><dt>Purchase price</dt><dd id="l-pp"></dd><dt>Equity put in</dt><dd id="l-eq0"></dd><dt>Sale price</dt><dd id="l-sale"></dd><dt>Equity at exit</dt><dd id="l-eq1"></dd></dl>
+            </div>
+          </div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section navy" id="mustknow">
+    <div class="wrap split">
+      <div class="side">
+        <h2>What you absolutely have to know</h2>
+      </div>
+      <div>
+        <p class="lead">Everything matters, but three things come up again and again, especially in later rounds.</p>
+        <ul class="list">
+          <li><strong>Accounting, 1000%.</strong> Every basic question, plus multi-step scenarios walked through all three statements.</li>
+          <li><strong>Accretion / dilution math.</strong> Tell quickly whether a deal raises or lowers the buyer's EPS.</li>
+          <li><strong>Paper LBOs.</strong> A simple LBO in your head or on paper, with no Excel.</li>
+        </ul>
+        <p class="muted">Practice all three with the tools above.</p>
+      </div>
+    </div>
+  </section>
+  <section class="band" style="background-image:url('https://images.unsplash.com/photo-1580537659466-0a9bfa916a54?auto=format&fit=crop&w=2000&q=80')">
+    <div class="wrap">
+      <blockquote>Know the 400 questions like the back of your hand.</blockquote>
+    </div>
+  </section>
+  <section class="section" id="topics">
+    <div class="wrap split">
+      <div class="side">
+        <h2>The core topics</h2>
+        <p>Learn them roughly in this order. Each builds on the last.</p>
+      </div>
+      <div>
+        <div class="accordion">
+          <details><summary><span id='accounting'>Accounting</span></summary><div class="body"><p>The three statements and how any change flows through all of them. Start here, since everything else builds on it.</p><p class='muted'>You'll get asked: walk me through the statements, how they link, and what happens when depreciation goes up $10.</p></div></details>
+          <details><summary><span id='ev'>Equity &amp; enterprise value</span></summary><div class="body"><p>What a company is worth to shareholders vs. to everyone who funds it, and how to bridge between them.</p><p class='muted'>You'll get asked: what's the difference, how do you bridge them, and why subtract cash?</p></div></details>
+          <details><summary><span id='valuation'>Valuation</span></summary><div class="body"><p>Comparable companies, precedent transactions, and the DCF, and when to use each.</p><p class='muted'>You'll get asked: how do you value a company, and which method gives the highest value?</p></div></details>
+          <details><summary><span id='dcf'>DCF</span></summary><div class="body"><p>Valuing a company on the cash it will generate, discounted back to today.</p><p class='muted'>You'll get asked: walk me through a DCF, how do you get WACC, and what are the two terminal value methods?</p></div></details>
+          <details><summary><span id='mergers'>Merger models</span></summary><div class="body"><p>What happens when one company buys another, how it pays, and whether it's accretive or dilutive.</p><p class='muted'>You'll get asked: why buy a company, walk me through a merger model, and is this deal accretive?</p></div></details>
+          <details><summary><span id='lbo'>LBOs</span></summary><div class="body"><p>How private equity firms buy companies with lots of debt, and how they calculate returns.</p><p class='muted'>You'll get asked: walk me through an LBO, why use debt, and run a paper LBO.</p></div></details>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section chalk" id="materials">
+    <div class="wrap split">
+      <div class="side">
+        <h2>Study materials</h2>
+        <p>In the order you should use them.</p>
+      </div>
+      <div>
+        <ul class="dl-list">
+          <li><a href="#" id="study-folder"><span class="dl-title">My study folder</span><span class="dl-desc">The core topic guides for every subject, in the order to read them, plus a debt cheat sheet. Shared privately with you.</span><span class="dl-go">Open folder</span></a></li>
+          <li><a href="https://mergersandinquisitions.com/400-questions-investment-banking/" target="_blank" rel="noopener"><span class="dl-title">The 400 Questions guide</span><span class="dl-desc">The guide to know cold by recruiting. Free from the official site: enter your email and they send it.</span><span class="dl-go">Get the guide</span></a></li>
+          <li><a href="files/tech-and-behavioral-question-bank.xlsx" download><span class="dl-title">Question bank</span><span class="dl-desc">Hundreds of technical questions by topic, plus links to more practice. Originally compiled by Knoton Fung.</span><span class="dl-go">Download</span></a></li>
+        </ul>
+        <div class="rule-quote">
+          <h3>Ask me for the UBS workshop materials</h3>
+          <p>They're harder than real interviews. Save them for once the 400 are down, as the ultimate practice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <nav class="next" aria-label="Chapters">
+    <a href="behaviorals.html"><small>Previous</small><span>Behaviorals</span></a>
+    <a href="interviews.html"><small>Next</small><span>Interviews</span></a>
+  </nav>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div>
+        <a href="index.html" class="brand">The Recruiting Handbook</a>
+        <p>Made for my little brother.</p>
+      </div>
+      <p>Est. 2026</p>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+  <script>
+  // ---------- Flashcards ----------
+  var CARDS = [{"t": "Accounting", "q": "Walk me through the three financial statements.", "a": "The income statement shows revenue, expenses and net income over a period. The balance sheet shows assets, liabilities and equity at one point in time, and assets always equal liabilities plus equity. The cash flow statement starts with net income, adjusts for non-cash items and working capital, then adds investing and financing activity to show how cash changed."}, {"t": "Accounting", "q": "How do the three statements link together?", "a": "Net income from the income statement is the top line of the cash flow statement and flows into retained earnings on the balance sheet. Non-cash expenses like depreciation are added back on the cash flow statement. Changes in balance sheet items show up on the cash flow statement, and ending cash becomes the cash on the balance sheet."}, {"t": "Accounting", "q": "If you could only look at one statement, which would you pick?", "a": "The cash flow statement, because it shows how much cash the business actually generates. You can usually piece the rest together from it and the starting balance sheet."}, {"t": "Accounting", "q": "Depreciation goes up by $10. Walk it through (25% tax rate).", "a": "Income statement: pre-tax income falls $10, taxes fall $2.50, net income falls $7.50. Cash flow: net income is down $7.50, but you add back the $10 of depreciation, so cash is up $2.50. Balance sheet: cash up $2.50, PP&E down $10, so assets are down $7.50. Retained earnings are down $7.50, so it balances."}, {"t": "Accounting", "q": "Why do you add depreciation back on the cash flow statement?", "a": "Because it's a non-cash expense. It lowered net income, but no cash actually left the business in that period."}, {"t": "Accounting", "q": "Inventory goes up by $10, paid in cash. What happens?", "a": "Nothing on the income statement. On the cash flow statement, the increase in inventory is a use of cash, so cash falls $10. On the balance sheet, cash is down $10 and inventory is up $10, so it balances."}, {"t": "Accounting", "q": "What is working capital?", "a": "Current assets minus current liabilities. When operating working capital increases, for example more inventory or receivables, the company has used cash."}, {"t": "Accounting", "q": "What is goodwill?", "a": "When one company buys another, goodwill is the amount paid above the fair value of the target's identifiable net assets. It shows up on the buyer's balance sheet."}, {"t": "EV & Equity Value", "q": "What's the difference between equity value and enterprise value?", "a": "Equity value is what the company is worth to its shareholders: share price times diluted shares. Enterprise value is what the core business is worth to everyone who funds it, shareholders and lenders alike."}, {"t": "EV & Equity Value", "q": "How do you get from equity value to enterprise value?", "a": "Start with equity value, add debt, preferred stock and noncontrolling interests, then subtract cash. That's the simple version most interviews expect."}, {"t": "EV & Equity Value", "q": "Why do you subtract cash when calculating enterprise value?", "a": "Cash isn't part of the core operating business, and a buyer effectively gets it back when they acquire the company. Enterprise value is meant to capture just the operations."}, {"t": "EV & Equity Value", "q": "Can enterprise value be negative?", "a": "Yes. If a company holds more cash than its equity value plus debt, which sometimes happens with struggling companies sitting on a lot of cash."}, {"t": "EV & Equity Value", "q": "Which multiples use enterprise value, and which use equity value?", "a": "Match the numerator to the metric. Enterprise value goes with metrics available to all investors, like EV / Revenue and EV / EBITDA. Equity value goes with metrics only for shareholders, like price / earnings."}, {"t": "Valuation", "q": "How do you value a company?", "a": "The three main ways are comparable companies (how similar public companies trade), precedent transactions (what buyers paid for similar companies), and a DCF (the value of the cash it will generate). You usually use all three and compare the ranges."}, {"t": "Valuation", "q": "Which valuation method usually gives the highest value?", "a": "Precedent transactions, usually, because buyers pay a control premium to take over a company. A DCF can land anywhere depending on your assumptions."}, {"t": "Valuation", "q": "How do you pick comparable companies?", "a": "Mainly by industry, then size, geography, and similar growth and margins. You want companies investors would see as real substitutes."}, {"t": "Valuation", "q": "Why is EV / EBITDA so commonly used?", "a": "It isn't affected by how a company is financed, so you can compare companies with different amounts of debt, and EBITDA is a rough stand-in for operating cash flow."}, {"t": "DCF", "q": "Walk me through a DCF.", "a": "Project the company's unlevered free cash flow for about five to ten years. Calculate a terminal value for everything after that. Discount the cash flows and terminal value back to today using WACC, and add them up to get enterprise value. Then bridge to equity value and divide by diluted shares for a value per share."}, {"t": "DCF", "q": "How do you calculate unlevered free cash flow?", "a": "Start with EBIT, take out taxes, add back depreciation and other non-cash charges, then subtract capital expenditures and any increase in working capital."}, {"t": "DCF", "q": "What is WACC?", "a": "The weighted average cost of capital: the blended return all of a company's investors expect. It weights the cost of equity and the after-tax cost of debt by how much of each the company uses."}, {"t": "DCF", "q": "How do you calculate the cost of equity?", "a": "Usually with CAPM: the risk-free rate plus beta times the equity risk premium. Beta measures how much the stock moves relative to the market."}, {"t": "DCF", "q": "What are the two ways to calculate terminal value?", "a": "The perpetuity growth method assumes cash flows grow at a small constant rate forever. The exit multiple method applies a multiple, like EV / EBITDA, to the final year. It's smart to sanity-check one against the other."}, {"t": "DCF", "q": "Why is debt usually cheaper than equity?", "a": "Interest is tax-deductible, and lenders get paid back before shareholders, so they take less risk and accept a lower return."}, {"t": "M&A", "q": "Why would one company buy another?", "a": "To grow faster, gain market share, enter a new market or product, pick up technology or talent, or create synergies, meaning cost savings or extra revenue from combining."}, {"t": "M&A", "q": "What does accretive vs. dilutive mean?", "a": "If the buyer's earnings per share go up after the deal, it's accretive. If they go down, it's dilutive."}, {"t": "M&A", "q": "Quick rule of thumb for an all-stock deal?", "a": "If the buyer's P/E multiple is higher than the P/E it's paying for the target, the deal is accretive. If it's lower, it's dilutive. That's before any synergies."}, {"t": "M&A", "q": "How do you compare the cost of paying with cash, debt or stock?", "a": "Cash costs the interest you'd have earned on it, after tax. Debt costs the interest you'll pay, after tax. Stock costs the earnings you give away to new shareholders, which you can estimate as the buyer's earnings divided by its share price. Cash is usually cheapest, and stock usually the most expensive."}, {"t": "LBOs", "q": "Walk me through an LBO.", "a": "A private equity firm buys a company using a lot of debt and a smaller amount of its own money. Over three to seven years it uses the company's cash flow to pay down debt and tries to grow earnings. Then it sells the company and measures its return on the equity it put in."}, {"t": "LBOs", "q": "Why use so much debt in an LBO?", "a": "Less of the firm's own money goes in, so any gain is spread over a smaller equity check, which boosts the return. Interest is also tax-deductible."}, {"t": "LBOs", "q": "What makes a good LBO candidate?", "a": "Steady, predictable cash flow, low capital needs, a strong market position, room to cut costs or grow, and a reasonable purchase price."}, {"t": "LBOs", "q": "What drives returns in an LBO?", "a": "Three things: growing EBITDA, paying down debt, and selling at a higher multiple than you bought at."}, {"t": "LBOs", "q": "Rules of thumb for LBO returns?", "a": "Doubling your money in five years is roughly a 15% IRR. Tripling it in five years is roughly 25%."}];
+  var KEY = "rh-known";
+  function loadKnown() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
+  function saveKnown(k) { try { localStorage.setItem(KEY, JSON.stringify(k)); } catch (e) {} }
+  var known = loadKnown(), topic = "All", deck = [], idx = 0;
+  var card = document.getElementById("flash");
+  function build() {
+    deck = CARDS.map(function (c, i) { return i; }).filter(function (i) {
+      return (topic === "All" || CARDS[i].t === topic) && known.indexOf(i) === -1;
+    });
+    idx = 0; show();
+  }
+  function show() {
+    card.classList.remove("flipped");
+    var total = CARDS.filter(function (c) { return topic === "All" || c.t === topic; }).length;
+    if (!deck.length) {
+      document.getElementById("f-topic").textContent = topic;
+      document.getElementById("f-q").textContent = "You've got every card in this set. Reset progress to go again.";
+      document.getElementById("f-a").textContent = "";
+      document.getElementById("f-count").textContent = total + " of " + total + " known";
+      return;
+    }
+    var c = CARDS[deck[idx]];
+    document.getElementById("f-topic").textContent = c.t;
+    document.getElementById("f-topic2").textContent = c.t;
+    document.getElementById("f-q").textContent = c.q;
+    setTimeout(function () { document.getElementById("f-a").textContent = c.a; }, 150);
+    document.getElementById("f-count").textContent = "Card " + (idx + 1) + " of " + deck.length + " \u00b7 " + (total - deck.length) + " known";
+  }
+  function flip() { if (deck.length) card.classList.toggle("flipped"); }
+  card.addEventListener("click", flip);
+  card.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
+  document.getElementById("f-next").onclick = function () { if (deck.length) { idx = (idx + 1) % deck.length; show(); } };
+  document.getElementById("f-prev").onclick = function () { if (deck.length) { idx = (idx - 1 + deck.length) % deck.length; show(); } };
+  document.getElementById("f-shuffle").onclick = function () {
+    for (var i = deck.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = deck[i]; deck[i] = deck[j]; deck[j] = t; }
+    idx = 0; show();
+  };
+  document.getElementById("f-got").onclick = function () {
+    if (!deck.length) return;
+    known.push(deck[idx]); saveKnown(known);
+    deck.splice(idx, 1); if (idx >= deck.length) idx = 0; show();
+  };
+  document.getElementById("f-reset").onclick = function () { known = []; saveKnown(known); build(); };
+  document.querySelectorAll("[data-topic]").forEach(function (b) {
+    b.onclick = function () {
+      document.querySelectorAll("[data-topic]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      topic = b.dataset.topic; build();
+    };
+  });
+  build();
+
+  // ---------- Accounting walkthrough ----------
+  var SCEN = [["Pre-tax income falls $10. At a 25% tax rate, taxes fall $2.50, so net income falls <b>$7.50</b>.", "Net income is down $7.50, but you add back the $10 of depreciation because it's non-cash. Cash is up <b>$2.50</b>.", "Cash +$2.50 and PP&amp;E &minus;$10, so assets are down $7.50. Retained earnings are down $7.50. <b>It balances.</b>"], ["<b>No change.</b> Buying inventory isn't an expense until it's sold.", "The increase in inventory is a use of cash, so cash is down <b>$10</b>.", "Cash &minus;$10 and inventory +$10. Total assets don't change. <b>It balances.</b>"], ["Revenue up $10. Taxes up $2.50 (assume they're paid in cash). Net income up <b>$7.50</b>.", "Net income +$7.50, but accounts receivable rose $10, which is a use of cash. Cash is down <b>$2.50</b>.", "Cash &minus;$2.50 and receivables +$10, so assets are up $7.50. Retained earnings are up $7.50. <b>It balances.</b>"], ["It's an expense: pre-tax income falls $10, net income falls <b>$7.50</b>.", "Net income &minus;$7.50, add back $10 because it's non-cash. Cash is up <b>$2.50</b>.", "Cash +$2.50. Retained earnings &minus;$7.50, but common stock +$10, so equity is up $2.50. <b>It balances.</b>"], ["<b>No change</b> yet. Depreciation and interest only start in later periods.", "Investing: &minus;$100 for the equipment. Financing: +$100 from the debt. Net cash change is <b>$0</b>.", "PP&amp;E +$100 and debt +$100. <b>It balances.</b>"]];
+  var cur = 0, step = 0, cols = document.querySelectorAll("#walk > div");
+  function renderWalk() {
+    cols.forEach(function (c, i) {
+      c.querySelector("p").innerHTML = SCEN[cur][i];
+      c.classList.toggle("show", i < step);
+    });
+    document.getElementById("w-next").disabled = step >= 3;
+  }
+  document.getElementById("w-next").onclick = function () { if (step < 3) { step++; renderWalk(); } };
+  document.getElementById("w-reset").onclick = function () { step = 0; renderWalk(); };
+  document.querySelectorAll("[data-s]").forEach(function (b) {
+    b.onclick = function () {
+      document.querySelectorAll("[data-s]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      cur = +b.dataset.s; step = 0; renderWalk();
+    };
+  });
+  renderWalk();
+
+  // ---------- Calculators ----------
+  function v(id) { return parseFloat(document.getElementById(id).value) || 0; }
+  function money(n) { return "$" + n.toFixed(2); }
+  function calcAD() {
+    var ni = v("a-ni"), sh = v("a-sh"), px = v("a-px"), tni = v("a-tni"), pp = v("a-pp");
+    var st = Math.min(Math.max(v("a-stock"), 0), 100) / 100, rate = v("a-rate") / 100, tax = v("a-tax") / 100;
+    if (!sh || !px) return;
+    var newSh = pp * st / px;
+    var cost = pp * (1 - st) * rate * (1 - tax);
+    var eps0 = ni / sh, eps1 = (ni + tni - cost) / (sh + newSh);
+    var pct = (eps1 / eps0 - 1) * 100;
+    document.getElementById("a-out").textContent = (pct >= 0 ? "+" : "") + pct.toFixed(1) + "%";
+    document.getElementById("a-verdict").textContent = pct > 0.05 ? "Accretive" : pct < -0.05 ? "Dilutive" : "Roughly neutral";
+    document.getElementById("a-eps0").textContent = money(eps0);
+    document.getElementById("a-eps1").textContent = money(eps1);
+    document.getElementById("a-new").textContent = newSh.toFixed(1);
+    document.getElementById("a-cost").textContent = money(cost);
+  }
+  function calcLBO() {
+    var pp = v("l-e0") * v("l-m0"), eq0 = pp * (1 - v("l-debt") / 100);
+    var sale = v("l-e1") * v("l-m1"), eq1 = sale - v("l-d1"), yrs = v("l-yrs");
+    document.getElementById("l-pp").textContent = "$" + pp.toFixed(0);
+    document.getElementById("l-eq0").textContent = "$" + eq0.toFixed(0);
+    document.getElementById("l-sale").textContent = "$" + sale.toFixed(0);
+    document.getElementById("l-eq1").textContent = "$" + eq1.toFixed(0);
+    if (eq0 <= 0 || yrs <= 0) { document.getElementById("l-irr").textContent = "\u2013"; return; }
+    var moic = eq1 / eq0, irr = moic > 0 ? (Math.pow(moic, 1 / yrs) - 1) * 100 : -100;
+    document.getElementById("l-irr").textContent = irr.toFixed(1) + "% IRR";
+    document.getElementById("l-moic").textContent = moic.toFixed(2) + "x your money";
+  }
+  document.querySelectorAll(".calc input").forEach(function (i) { i.addEventListener("input", function () { calcAD(); calcLBO(); }); });
+  calcAD(); calcLBO();
+  </script>
+</body>
+</html>

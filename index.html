@@ -4,148 +4,99 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Recruiting Handbook</title>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-
-  <!-- Connects the design file -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
 
-  <!-- ===================== TOP BAR ===================== -->
-  <header class="topbar">
-
-    <!-- MENU (top-left). Click "Menu" to open the dropdown. -->
-    <div class="menu">
-      <button class="menu-button" onclick="toggleMenu()">
-        <span class="menu-icon">&#9776;</span> Menu
-      </button>
-
-      <!-- The dropdown itself. Each "menu-group" is a tab with its pages underneath. -->
-      <div class="dropdown" id="dropdown">
-
-        <div class="menu-group">
-          <p class="menu-heading">Getting Started</p>
-          <a href="timeline.html">Recruiting Timeline</a>
-          <a href="#">Groups &amp; Banks</a>
-        </div>
-
-        <div class="menu-group">
-          <p class="menu-heading">Technicals</p>
-          <a href="#">Accounting</a>
-          <a href="#">Valuation</a>
-          <a href="#">DCF</a>
-          <a href="#">M&amp;A &amp; LBOs</a>
-        </div>
-
-        <div class="menu-group">
-          <p class="menu-heading">The Process</p>
-          <a href="#">Networking</a>
-          <a href="#">Behaviorals</a>
-          <a href="#">Superdays</a>
-        </div>
-
-        <div class="menu-group">
-          <p class="menu-heading">The Toolkit</p>
-          <a href="#">Contacts</a>
-          <a href="#">Trackers &amp; Templates</a>
-          <a href="#">Resources</a>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- Center title (the "monogram" look) -->
-    <a href="index.html" class="wordmark">The Recruiting Handbook</a>
-
-    <!-- Right side: small detail, change or delete -->
-    <span class="est">Est. 2026</span>
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <button class="menu-toggle" aria-label="Open menu"><span class="bars"></span>Menu</button>
+    <a href="index.html" class="brand">The Recruiting Handbook</a>
+    <div class="header-right"><a href="timeline.html">Start here</a></div>
   </header>
 
-  <!-- ===================== HERO ===================== -->
-  <section class="hero">
-    <p class="eyebrow">A Guide to Investment Banking Recruiting</p>
-    <h1>The Recruiting<br><em>Handbook.</em></h1>
-    <div class="rule"></div>
-    <p class="intro">
-      Everything you need to know to survive sophomore recruitment.
-      Start now so we can have neighboring houses in the Hamptons one day.
-    </p>
-    <a href="timeline.html" class="button">Start with the Timeline</a>
-  </section>
+  <!-- ============ FULL-SCREEN MENU ============ -->
+  <nav class="menu-panel" aria-label="Chapters">
+    <div class="menu-photo" style="background-image:url('https://images.unsplash.com/photo-1586782002395-4b748cf6e71d?auto=format&fit=crop&w=1400&q=80')"></div>
+    <div class="menu-list">
+      <button class="menu-close">Close</button>
+      <ol>
+        <li><a href="timeline.html">The Timeline</a></li>
+        <li><a href="banks.html">Groups &amp; Banks</a></li>
+        <li><a href="nontarget.html">The Non-Target Playbook</a></li>
+        <li><a href="insight.html">Insight Programs</a></li>
+        <li><a href="networking.html">Networking</a><div class="menu-sub"><a href="networking.html#who">Who to contact</a><a href="networking.html#email">Sending the email</a><a href="networking.html#call">The call</a><a href="networking.html#organized">Stay organized</a></div></li>
+        <li><a href="behaviorals.html">Behaviorals</a></li>
+        <li><a href="technicals.html">Technicals</a><div class="menu-sub"><a href="technicals.html#flashcards">Flashcards</a><a href="technicals.html#practice">Practice tools</a><a href="technicals.html#topics">Core topics</a><a href="technicals.html#materials">Study materials</a></div></li>
+        <li><a href="interviews.html">Interviews</a><div class="menu-sub"><a href="interviews.html#hirevue">HireVue</a><a href="interviews.html#first">First round</a><a href="interviews.html#superday">Superday</a><a href="interviews.html#offers">Offers</a></div></li>
+        <li><a href="toolkit.html">The Toolkit</a><div class="menu-sub"><a href="toolkit.html#downloads">Downloads</a><a href="toolkit.html#cover">Cover letters</a><a href="toolkit.html#resources">Resources</a></div></li>
+      </ol>
+    </div>
+  </nav>
 
-  <!-- ===================== THE SECTIONS ===================== -->
-  <section class="chapters">
-    <h2>The Chapters</h2>
-    <div class="rule small"></div>
-
-    <div class="chapter-grid">
-
-      <a href="timeline.html" class="chapter">
-        <span class="number">I</span>
-        <h3>The Timeline</h3>
-        <p>What to do freshman year through senior year, and when applications open.</p>
-      </a>
-
-      <a href="#" class="chapter">
-        <span class="number">II</span>
-        <h3>Networking</h3>
-        <p>Cold emails, coffee chats, and how to be remembered for the right reasons.</p>
-      </a>
-
-      <a href="#" class="chapter">
-        <span class="number">III</span>
-        <h3>Technicals</h3>
-        <p>Accounting, valuation, DCFs, LBOs, and M&amp;A, explained plainly.</p>
-      </a>
-
-      <a href="#" class="chapter">
-        <span class="number">IV</span>
-        <h3>Behaviorals</h3>
-        <p>"Walk me through your resume," "Why banking," and stories that land.</p>
-      </a>
-
-      <a href="#" class="chapter">
-        <span class="number">V</span>
-        <h3>Superdays</h3>
-        <p>What the final round looks like and how to close it out.</p>
-      </a>
-
-      <a href="#" class="chapter">
-        <span class="number">VI</span>
-        <h3>The Toolkit</h3>
-        <p>Contacts, trackers, and the templates I used, all in one place.</p>
-      </a>
-
+  <section class="hero" style="background-image:url('https://images.unsplash.com/photo-1534469650761-fce6cc26ac0d?auto=format&fit=crop&w=2000&q=80')">
+    <div class="wrap">
+      <h1>The Recruiting Handbook</h1>
+      <p class="hero-sub">Everything you need to know to survive sophomore recruitment.
+        Start now so we can have neighboring houses in the Hamptons one day.</p>
     </div>
   </section>
 
-  <!-- ===================== QUOTE BANNER ===================== -->
-  <section class="banner">
-    <p class="quote">"Be early, be prepared, and always send the thank-you note."</p>
-    <p class="quote-credit">Rule No. 1</p>
+  <section class="section">
+    <div class="wrap">
+      <div class="intro-grid">
+        <p class="lead">Investment banking recruiting starts earlier than anyone tells you.
+          This is everything I learned going through it, in the order you'll need it.</p>
+        <p class="muted">Read it front to back once, then come back to whichever chapter
+          you're in. Every template I used is in here too.</p>
+      </div>
+      <ol class="index">
+        <li><a href="timeline.html"><span class="num">I</span><span class="title">The Timeline</span><span class="desc">What to do each year, and when applications open.</span><span class="thumb" style="background-image:url('https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=600&q=80')"></span></a></li>
+        <li><a href="banks.html"><span class="num">II</span><span class="title">Groups &amp; Banks</span><span class="desc">Bulge bracket, boutique, middle market, and every group.</span><span class="thumb" style="background-image:url('https://images.unsplash.com/photo-1617375819318-67968e5b25c3?auto=format&fit=crop&w=600&q=80')"></span></a></li>
+        <li><a href="nontarget.html"><span class="num">III</span><span class="title">The Non-Target Playbook</span><span class="desc">Why this site exists, and how to turn a disadvantage into your edge.</span><span class="thumb" style="background-image:url('https://images.unsplash.com/photo-1483129804960-cb1964499894?auto=format&fit=crop&w=600&q=80')"></span></a></li>
+        <li><a href="insight.html"><span class="num">IV</span><span class="title">Insight Programs</span><span class="desc">The early programs that put you on a bank's radar.</span><span class="thumb" style="background-image:url('https://images.unsplash.com/photo-1501503069356-3c6b82a17d89?auto=format&fit=crop&w=600&q=80')"></span></a></li>
+        <li><a href="networking.html"><span class="num">V</span><span class="title">Networking</span><span class="desc">How to get people to pull for you.</span><span class="thumb" style="background-image:url('https://images.unsplash.com/photo-1623039405147-547794f92e9e?auto=format&fit=crop&w=600&q=80')"></span></a></li>
+        <li><a href="behaviorals.html"><span class="num">VI</span><span class="title">Behaviorals</span><span class="desc">Your story, your deals, and the news.</span><span class="thumb" style="background-image:url('https://images.unsplash.com/photo-1497008386681-a7941f08011e?auto=format&fit=crop&w=600&q=80')"></span></a></li>
+        <li><a href="technicals.html"><span class="num">VII</span><span class="title">Technicals</span><span class="desc">What to study, in what order, and practice tools.</span><span class="thumb" style="background-image:url('https://images.unsplash.com/photo-1580537659466-0a9bfa916a54?auto=format&fit=crop&w=600&q=80')"></span></a></li>
+        <li><a href="interviews.html"><span class="num">VIII</span><span class="title">Interviews</span><span class="desc">HireVue, first rounds, Superdays, and offers.</span><span class="thumb" style="background-image:url('https://images.unsplash.com/photo-1720926738182-f5063d97a259?auto=format&fit=crop&w=600&q=80')"></span></a></li>
+        <li><a href="toolkit.html"><span class="num">IX</span><span class="title">The Toolkit</span><span class="desc">Every tracker, template, and resource in one place.</span><span class="thumb" style="background-image:url('https://images.unsplash.com/photo-1689421755150-9c3b8dc3a45b?auto=format&fit=crop&w=600&q=80')"></span></a></li>
+      </ol>
+    </div>
   </section>
 
-  <!-- ===================== FOOTER ===================== -->
-  <footer>
-    <p class="footer-mark">The Recruiting Handbook</p>
-    <p>Made for my little brother.</p>
+  <section class="band" style="background-image:url('https://images.unsplash.com/photo-1586782002395-4b748cf6e71d?auto=format&fit=crop&w=2000&q=80')">
+    <div class="wrap">
+      <blockquote>Recruiting happens sophomore year. Plan to be ready by the end of freshman year.</blockquote>
+      <cite>The one thing to remember</cite>
+    </div>
+  </section>
+
+  <section class="section navy">
+    <div class="wrap">
+      <h2>By the numbers</h2>
+      <div class="facts">
+        <div class="fact"><div class="big">~21 months</div><p>How far ahead the first applications now open.</p></div>
+        <div class="fact"><div class="big">4&ndash;8</div><p>People to get to know at each bank you want.</p></div>
+        <div class="fact"><div class="big">400</div><p>Technical questions to know like the back of your hand.</p></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div>
+        <a href="index.html" class="brand">The Recruiting Handbook</a>
+        <p>Made for my little brother.</p>
+      </div>
+      <p>Est. 2026</p>
+    </div>
   </footer>
 
-  <!-- ===================== SCRIPT: makes the menu open and close ===================== -->
-  <script>
-    function toggleMenu() {
-      document.getElementById("dropdown").classList.toggle("open");
-    }
-    // Close the menu if you click anywhere else on the page
-    document.addEventListener("click", function (event) {
-      if (!event.target.closest(".menu")) {
-        document.getElementById("dropdown").classList.remove("open");
-      }
-    });
-  </script>
-
+  <script src="site.js"></script>
 </body>
 </html>
